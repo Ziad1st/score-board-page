@@ -1,0 +1,37 @@
+<!-- بسم الله الرحمن الرحيم -->
+<!doctype html>
+<html>
+    <head>
+        <link rel="stylesheet" href="../CSS/exercise.css">
+        <!-- importing fonts -->
+        <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&family=Happy+Monkey&family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Happy+Monkey&family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div class="main">
+            <div class="score">
+                <div class="home">
+                    <h1>HOME</h1>
+                    <p id="home-score" class="score-num">00</p>
+                    <div class="btns">
+                        <button onclick="plusOneForHome()" class="btn">+1</button>
+                        <button onclick="plusTwoForHome()" class="btn">+2</button>
+                        <button onclick="plusThreeForHome()" class="btn">+3</button>
+                    </div>
+                </div>
+                <div class="guest">
+                    <h1>GUEST</h1>
+                    <p id="guest-score" class="score-num">00</p>
+                    <div class="btns">
+                        <button onclick="plusOneForGuest()" class="btn">+1</button>
+                        <button onclick="plusTwoForGuest()" class="btn">+2</button>
+                        <button onclick="plusThreeForGuest()" class="btn">+3</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script src="../JS/exercise.js"></script>
+    </body>
+</html>
