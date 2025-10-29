@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-shadow: 0px 0px 1px black;
+}
+/* 
+my colors
+#15204c
+#ff3c64
+#fff
+#eee */
+
+.main {
+    padding: 0px 100px;
+}
+
+.score {
+    color: white;
+    margin: 70px auto;
+    background-color: #15204c;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px;
+    font-family: monospace;
+}
+
+.score .home ,.score .guest  {
+    display: flex;
+    flex-direction: column;
+    width: 35%;
+    text-align: center;
+}
+
+.score div h1 {
+    font-size: 60px;
+    font-family: "Orbitron", sans-serif;
+}
+
+.score div .score-num {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ff3c64;
+    background-color: black;
+    border-radius: 5px;
+    font-size: 90px;
+    margin: 15px 0;
+    font-family: "Orbitron", sans-serif;
+    font-weight: 700;
+    padding: 20px 10px;
+}
+
+
+
+.btns {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.btns button {
+    background-color: transparent;
+    padding: 7px 15px;
+    border-radius: 5px;
+    border: 1px solid #bdbdbd;
+    color: #bdbdbd;
+    text-shadow: 0px 0px 1px white;
+    font-size: 25px;
+    font-style: italic;
+    font-family: "Orbitron", sans-serif;
+    cursor: pointer;
+}
